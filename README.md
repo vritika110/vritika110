@@ -2,7 +2,7 @@
 
 2nd-year **B.Tech Computer Science & Engineering** student building practical **full-stack web applications and applied AI/ML tools**. Currently open to **Software Engineering, Full-Stack, and AI/ML Internships**.
 
-- **Email:** [vritika110@gmail.com](mailto:vritika110@gmail.com)
+- **Connect:** [LinkedIn](https://www.linkedin.com/in/vritika-rajani-0621ba378) · [Email](mailto:vritika110@gmail.com)
 - **Languages:** Python, TypeScript, JavaScript, Java, C, SQL
 - **Frontend:** React, Next.js, Vite, Tailwind CSS
 - **Backend & Data:** FastAPI, Node.js, Express, Hono, Cloudflare Workers, Supabase, PostgreSQL, Firebase
